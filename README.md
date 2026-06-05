@@ -44,6 +44,23 @@ Titanic Dataset
 * Most passengers were between 20 and 40 years old.
 * Missing values were successfully handled during data cleaning.
 
+## Results
+
+### Missing Values Heatmap
+![Missing Values](images/missing_values_heatmap.png)
+
+### Survival Distribution
+![Survival Distribution](images/survival_distribution.png)
+
+### Survival by Gender
+![Survival by Gender](images/survival_by_gender.png)
+
+### Survival by Passenger Class
+![Survival by Class](images/survival_by_class.png)
+
+### Correlation Matrix
+![Correlation Matrix](images/correlation_matrix.png)
+
 ### Project Structure
 
 PRODIGY_DS_02/
